@@ -1,0 +1,109 @@
+/* Header Styles */
+header {
+  background-color: #fff;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.top-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+}
+
+.logo-icon {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  padding: 5px;
+}
+
+.logo-text {
+  margin-left: 12%;
+  width: 107;
+  height: 44;
+  angle: 0 deg;
+  opacity: 1;
+  top: 36px;
+  left: 667px;
+  font-family: Inter;
+  font-weight: 800;
+  font-style: Extra Bold;
+  font-size: 36px;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 1px;
+  vertical-align: middle;
+}
+
+.header-icons {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+}
+
+.language {
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Navigation */
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  padding: 20px;
+  border-top: 1px solid #e0e0e0;
+}
+
+nav a {
+  text-decoration: none;
+  color: #000;
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+/* Mobile Menu Icon */
+.mobile-menu {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.mobile-menu span {
+  width: 25px;
+  height: 3px;
+  background-color: #000;
+}
+
+@media (max-width: 768px) {
+  .top-header {
+    padding: 15px 20px;
+  }
+
+  nav {
+    display: none;
+  }
+
+  .mobile-menu {
+    display: flex;
+  }
+
+  .header-icons .icon:not(:last-child) {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .logo-text {
+    margin-left: 20%;
+  }
+}

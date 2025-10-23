@@ -1,0 +1,56 @@
+/* Filter Section */
+.filter-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 40px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.items-count {
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.hide-filter {
+  padding-left: 0%;
+  cursor: pointer;
+  color: #666;
+  font-size: 14px;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.hide-filter:hover {
+  text-decoration: underline;
+}
+
+.material-symbols-outlined {
+  font-variation-settings:
+  'FILL' 0,
+  'wght' 400,
+  'GRAD' 0,
+  'opsz' 24
+}
+
+.sort-dropdown {
+  position: relative;
+}
+
+.sort-dropdown select {
+  padding: 8px 30px 8px 10px;
+  border: 1px solid #e0e0e0;
+  background-color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  appearance: none;
+}
+
+@media (max-width: 768px) {
+  .filter-section {
+    padding: 20px;
+  }
+}
